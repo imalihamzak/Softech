@@ -1,0 +1,88 @@
+.admin-app {
+  color-scheme: light;
+  --white: 255 255 255;
+
+  --accent:     237 119 36;
+  --accent-50:  255 244 236;
+  --accent-100: 255 234 218;
+  --accent-200: 252 208 178;
+  --accent-300: 248 180 133;
+  --accent-400: 243 148 88;
+  --accent-500: 237 119 36;
+  --accent-600: 214 98 21;
+  --accent-700: 180 80 19;
+  --accent-800: 142 62 18;
+  --accent-900: 104 44 13;
+
+  --dark-50:  44 59 89;
+  --dark-100: 74 89 117;
+  --dark-200: 104 118 145;
+  --dark-300: 134 148 173;
+  --dark-400: 167 180 203;
+  --dark-500: 201 211 226;
+  --dark-600: 221 228 238;
+  --dark-700: 235 240 246;
+  --dark-800: 243 246 250;
+  --dark-900: 248 250 252;
+  --dark-950: 252 252 253;
+
+  --ink-on-accent: 15 23 42;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+.admin-app ::selection {
+  @apply bg-accent/20 text-accent-800;
+}
+
+.admin-app ::-webkit-scrollbar {
+  @apply w-1.5;
+}
+
+.admin-app ::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+.admin-app ::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+.admin-app ::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+.admin-app .card {
+  @apply bg-white border border-gray-200 rounded-xl p-6 shadow-sm;
+}
+
+.admin-app .input {
+  @apply w-full px-4 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-900 placeholder:text-gray-400 focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent/30 text-sm transition-colors;
+}
+
+.admin-app .btn-primary {
+  @apply px-4 py-2.5 rounded-lg bg-accent text-white text-sm font-semibold hover:bg-accent-800 transition-colors disabled:opacity-50;
+}
+
+.admin-app .btn-secondary {
+  @apply px-4 py-2.5 rounded-lg bg-white border border-gray-300 text-gray-700 text-sm font-medium hover:bg-gray-50 transition-colors;
+}
+
+.admin-app .badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.admin-app .badge-success {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-50 text-green-700 border border-green-200;
+}
+
+.admin-app .badge-warning {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-50 text-yellow-700 border border-yellow-200;
+}
+
+.admin-app .badge-danger {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-50 text-red-700 border border-red-200;
+}
+
+.admin-app .badge-info {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent-50 text-accent-800 border border-accent-200;
+}

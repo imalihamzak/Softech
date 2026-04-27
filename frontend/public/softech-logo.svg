@@ -1,0 +1,27 @@
+<svg width="256" height="256" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="softech-mark-gradient" x1="28" y1="16" x2="96" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58AEEA" />
+      <stop offset="0.42" stop-color="#5F68D7" />
+      <stop offset="0.7" stop-color="#9A42BF" />
+      <stop offset="1" stop-color="#ED7724" />
+    </linearGradient>
+    <linearGradient id="softech-circuit-gradient" x1="14" y1="24" x2="60" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#69C2F5" />
+      <stop offset="0.55" stop-color="#6175DF" />
+      <stop offset="1" stop-color="#8F4CCE" />
+    </linearGradient>
+    <filter id="softech-shadow" x="0" y="0" width="128" height="128" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.18" />
+    </filter>
+  </defs>
+  <g filter="url(#softech-shadow)">
+    <path d="M92 20H64C48.536 20 36 32.536 36 48C36 60.15 45.85 70 58 70H69C79.493 70 88 78.507 88 89C88 99.493 79.493 108 69 108H38" stroke="url(#softech-mark-gradient)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 28H34L41 35H52" stroke="url(#softech-circuit-gradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M14 44H28L36 52H50" stroke="url(#softech-circuit-gradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M18 60H32L39 67H51" stroke="url(#softech-circuit-gradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="14" cy="28" r="4.5" fill="url(#softech-circuit-gradient)" />
+    <circle cx="10" cy="44" r="4.5" fill="url(#softech-circuit-gradient)" />
+    <circle cx="14" cy="60" r="4.5" fill="url(#softech-circuit-gradient)" />
+  </g>
+</svg>
